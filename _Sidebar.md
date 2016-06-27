@@ -25,4 +25,4 @@
   - [최초 팀 회의](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/%EC%B5%9C%EC%B4%88-%ED%8C%80-%ED%9A%8C%EC%9D%98)
 
 * 공유 문서
-- [API]()
+  - [API]()
