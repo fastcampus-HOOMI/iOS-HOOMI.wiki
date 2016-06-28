@@ -4,6 +4,16 @@ Welcome to the iOS-HOOMI wiki!
 
 ![](http://cfile27.uf.tistory.com/image/23395833551CF97E2155C9)
 
+### iOS 구성원
+* 배지영
+  - 문서화 중독자
+
+* 이지호
+  - 손근질 뼈발자
+
+* 이은경
+  - 전철 기절자
+
 ### 협업 관리 툴
 
 * trello
