@@ -13,7 +13,7 @@ Welcome to the iOS-HOOMI wiki!
   - 손근질 뼈발자
 
 #### 이은경
-  - 전철 기절자
+  - 지하철 기절자
 
 ### 협업 관리 툴
 
