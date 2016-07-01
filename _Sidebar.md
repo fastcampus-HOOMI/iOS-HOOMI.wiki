@@ -4,10 +4,9 @@
     - [기획 및 구성]()
 
 -----------------------------------
-### ◈ Class & Data Dasign
+### ◈ Class Dasign
 
-- [Data Design Plan]()
-- [Class Design Plan]()
+- [Class Design Plan](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/ClassDesgin)
 
 ----------------------------------
 ### ◈ 발표 자료 및 회의록
