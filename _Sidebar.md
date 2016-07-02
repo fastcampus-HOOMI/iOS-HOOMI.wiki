@@ -8,6 +8,11 @@
 
 - [Class Design Plan](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/ClassDesgin)
 
+-----------------------------------
+### ◈ UI Dasign
+
+- [UI Design Plan](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/UI-Desgin)
+
 ----------------------------------
 ### ◈ 발표 자료 및 회의록
 
