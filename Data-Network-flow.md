@@ -1,4 +1,4 @@
-# login Page
+# Login Page
 ### 🐈 일반 로그인
  - c ⇢ s: ID(email) / 패스워드
  - s ⇢ c : response (회원 여부)
@@ -7,7 +7,7 @@
  - c ⇢ s: token
  - s ⇢ c : response (로그인 성공 여부)
 
-# signup Page
+# Signup Page
  - c ⇢ s : ID(email) / 이름 / 패스워드
  - s ⇢ c : token (회원 여부 판별)
  - 회원이 아닐 경우 main // 회원일 경우 login page
