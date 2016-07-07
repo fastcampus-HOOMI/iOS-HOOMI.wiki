@@ -13,6 +13,8 @@
 
 ***
 
+# 스토리보드 이동 시
+
 ```
 UIStoryboard *storyBoard = [UIStoryboard storyboardWithName:@"Uma" bundle:nil];
 MainTableViewController *mainViewController = [storyBoard instantiateViewControllerWithIdentifier:@"MainTableView"];
