@@ -1,11 +1,12 @@
-메인화면
-MainTableView
 
-회원가입
-SignUpPage
+## 메인화면
+### MainTableView
 
-이력서 상세화면
-DetailResume
+## 회원가입
+### SignUpPage
 
-마이페이지
-MyPage
+## 이력서 상세화면
+### DetailResume
+
+## 마이페이지
+### MyPage
