@@ -10,3 +10,17 @@
 
 ## 🐙 마이페이지
 #### MyPage
+
+***
+
+```
+UIStoryboard *storyBoard = [UIStoryboard storyboardWithName:@"Uma" bundle:nil];
+MainTableViewController *mainViewController = [storyBoard instantiateViewControllerWithIdentifier:@"MainTableView"];
+
+[[UIApplication sharedApplication].keyWindow setRootViewController:mainViewController];
+// 모달로 띄울 경우
+[self presentViewController:mainViewController animated:YES completion:nil];
+// 푸쉬
+[self.navigationController pushViewController:mainViewController animated:YES];
+
+```
