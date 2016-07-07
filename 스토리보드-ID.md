@@ -13,7 +13,9 @@
 
 ***
 
-# 스토리보드 이동 시 예시 코드
+# 스토리보드 이동 시
+
+#### 예시 코드
 
 ```
 UIStoryboard *storyBoard = [UIStoryboard storyboardWithName:@"Uma" bundle:nil];
