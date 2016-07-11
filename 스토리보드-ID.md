@@ -1,14 +1,17 @@
 
-## 🐙 메인화면
+## 🌵 메인화면
 #### MainTableView
 
-## 🐙 회원가입
+## 🌵 회원가입
 #### SignUpPage
 
 ## 🐙 이력서 상세화면
-#### [수정중]
+#### DetailResume
 
-## 🐙 마이페이지
+## 🐙 이력서 쓰기 화면
+#### DetailResume
+
+## 🍒 마이페이지
 #### MyPage
 
 ***
