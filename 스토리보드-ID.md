@@ -6,7 +6,7 @@
 #### SignUpPage
 
 ## 🐙 이력서 상세화면
-#### DetailResume
+#### [수정중]
 
 ## 🐙 마이페이지
 #### MyPage
