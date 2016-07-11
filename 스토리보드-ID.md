@@ -9,7 +9,7 @@
 #### DetailResume
 
 ## 🐙 이력서 쓰기 화면
-#### DetailResume
+#### WritePage
 
 ## 🍒 마이페이지
 #### MyPage
