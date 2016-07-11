@@ -1,6 +1,6 @@
 # Login Page
 ### 🐈 일반 로그인
- - c ⇢ s: ID(email) / 패스워드
+ - c ⇢ s: *userID(email)* / 패스워드
  - s ⇢ c : response (회원 여부)
 
 ### 🐈 소셜 로그인
@@ -8,7 +8,7 @@
  - s ⇢ c : response (로그인 성공 여부)
 
 # Signup Page
- - c ⇢ s : ID(email) / 이름 / 패스워드
+ - c ⇢ s : *userName(email)* / *이름(firstName, lastName)* / 패스워드
  - s ⇢ c : token (회원 여부 판별)
  - 회원이 아닐 경우 main // 회원일 경우 login page
 
@@ -39,3 +39,12 @@
 
 # My Page
 (작성중)
+
+
+****
+
+#### 변경사항
+2016.7.11
+* c ⇢ s
+  - userName : email
+  - 이름 -> firstName, lastName
