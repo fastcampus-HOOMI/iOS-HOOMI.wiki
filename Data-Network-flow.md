@@ -13,12 +13,13 @@
  - s ⇢ c : token (회원 여부 판별)
  - 회원이 아닐 경우 main // 회원일 경우 login page
 
+***
+
 [Main & Detail API Documentation](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
+
 # Main Page
  - c ⇢ s : 인기 글 (해당 이력서 key)
  - s ⇢ c : 인기 글 (해당 이력서 key)
-
-***
 
 # Detail Page
 ###  🐙 로드 시
