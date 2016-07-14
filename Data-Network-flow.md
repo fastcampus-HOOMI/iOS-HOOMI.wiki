@@ -94,7 +94,7 @@
 
 ***
 
-
+[My Page API](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2#mypage)
 # My Page
 
 ### 🐙 user view 로드 시
