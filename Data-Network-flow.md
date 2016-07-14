@@ -1,4 +1,4 @@
-# [Auth API Documentation](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
+[Auth API Documentation](https://gist.github.com/LeoHeo/c698ab648224f8a60b639ddfb139c2b2)
 # Login Page
 ### 🐈 일반 로그인
  - c ⇢ s: *userID(email)* / 패스워드
