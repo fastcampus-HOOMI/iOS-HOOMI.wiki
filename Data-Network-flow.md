@@ -96,7 +96,7 @@
 
 
 # My Page
-(작성중)
+
 ### 🐙 user view 로드 시
  - s ⇢ c : 해당 User의 이름 / E-mail / Job 상세 내역 데이터 
 
