@@ -94,6 +94,15 @@
 
 # My Page
 (작성중)
+### 🐙 user view 로드 시
+ - s ⇢ c : 해당 User의 이름 / E-mail / Job 상세 내역 데이터 
+
+### 🐙 내 글 목록 로드 시
+ - s ⇢ c : Job History 데이터 (대표이미지, "첫번째 줄 텍스트" - 논의필요 // 제목추가?) 
+
+### 🐙 내 글 목록에서 Job History 클릭 시
+ - c ⇢ s :  선택된 내 이력서 (Job History) 상세 내역 데이터 
+
 
 
 ****
