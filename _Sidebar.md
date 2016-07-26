@@ -16,7 +16,7 @@
 ----------------------------------
 ### ◈ Design Pattern
 
-- [lazyLoading](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/UI-Desgin)
+- [lazyLoading](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/lazyLoading)
 
 --------------
 ### ◈ 발표 자료 및 회의록
