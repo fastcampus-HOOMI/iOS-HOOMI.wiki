@@ -14,6 +14,11 @@
 - [UI Design Plan](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/UI-Desgin)
 
 ----------------------------------
+### ◈ Design Pattern
+
+- [lazyLoading](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/UI-Desgin)
+
+--------------
 ### ◈ 발표 자료 및 회의록
 
 - [역할 분담 회의](https://github.com/fastcampus-HOOMI/iOS-HOOMI/wiki/1Milestone-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4-%EC%98%88%EC%83%81-%EB%AA%A9%EB%A1%9D)
