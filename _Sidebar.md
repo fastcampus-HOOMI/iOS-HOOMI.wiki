@@ -35,4 +35,4 @@
 
 ## 🐙 server & client share document
 
-### [공용 wiki](https://github.com/najanda89/HOOMI-wiki/wiki)
+- [공용 wiki](https://github.com/najanda89/HOOMI-wiki/wiki)
