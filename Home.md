@@ -21,7 +21,7 @@ Welcome to the iOS-HOOMI wiki!
  - https://trello.com/b/Cp7mjQ8i/hoomi-dashboard
 
 * google docs
- - (생성 후 링크 공유)
+ - https://docs.google.com/spreadsheets/d/1rbWiouhtiP_fiULvBZx_uBKRCIhSzM2DqN7Kozl7pBY/edit?usp=sharing
 
 * Git
 * github
